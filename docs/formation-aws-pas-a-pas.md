@@ -573,7 +573,7 @@ aws cloudformation describe-stacks --stack-name llm-lab \
 
 ## Lab 5 — Pipeline CI/CD
 
-**Durée** : 75 min · **Prérequis** : Lab 4, pile `llm-lab` en service · **Objectif** : chaque `git push` sur `main` lance les tests, construit une image dans ECR, la déploie et vérifie la version en service.
+**Durée** : 75 min · **Prérequis** : Lab 4, pile `llm-lab` en service, dépôt ECR `llm-app` créé au Lab 3 · **Objectif** : chaque `git push` sur `main` lance les tests, construit une image dans ECR, la déploie et vérifie la version en service.
 
 Le pipeline a deux étages. Les tests tournent sur une machine de GitHub, sans aucun accès à AWS. Le déploiement tourne sur un exécuteur (« runner ») installé sur votre instance : il hérite des droits du rôle de l'instance, donc aucune clé AWS n'est stockée dans GitHub.
 
@@ -656,7 +656,7 @@ FAILED tests/test_api.py::test_message_trop_long - AssertionError: assert 200 ==
 | `config.sh` : jeton expiré | Le jeton dure 1 heure : recharger la page **New self-hosted runner** |
 | `Must not run with sudo` | Vous êtes `root` : tapez `exit`, puis `sudo -iu ec2-user` |
 | `permission denied` sur le socket Docker | L'exécuteur doit être installé pour `ec2-user` : `sudo ./svc.sh uninstall`, puis reprendre l'étape 5 |
-| `RepositoryNotFoundException` | Le dépôt ECR `llm-app` du Lab 3 a été supprimé : le recréer |
+| `name unknown: The repository with name 'llm-app' does not exist in the registry`, ou `RepositoryNotFoundException` | Le dépôt ECR `llm-app` n'existe pas : vous avez sauté le Lab 3, ou il a été supprimé. Dans CloudShell : `aws ecr create-repository --repository-name llm-app --region us-east-1`, puis **Actions** > l'exécution en échec > **Re-run jobs** > **Re-run failed jobs** |
 
 ---
 
