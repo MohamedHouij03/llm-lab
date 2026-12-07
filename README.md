@@ -12,7 +12,7 @@ sur Polytechnique Sousse.
 | Guide | Contenu | Où |
 | --- | --- | --- |
 | [Formation pas à pas sur AWS](docs/formation/README.md) | Labs 0 à 8 dans AWS Academy Learner Lab, dont le modèle spécialisé (Lab 6) et le RAG (Lab 7), puis le guide de l'enseignant. Une page par lab | AWS |
-| [Évaluation : vos modèles par le pipeline](docs/evaluation.md) | Projet noté : registre de modèles S3, déploiement du modèle par le pipeline, votre propre assistant, personnalisation de l'interface | AWS et Colab |
+| [Évaluation](docs/evaluation/README.md) | Projet noté : repartir de zéro et refaire les labs 4 à 7, puis registre de modèles S3, déploiement des modèles par le pipeline, retour arrière, interface ; bonus : bascule directe et fine-tuning prouvé | AWS et Colab |
 | [Guide local et fine-tuning](docs/guide-local-fine-tuning.md) | Faire tourner l'application sur son poste, spécialiser le modèle par LoRA, puis essayer le RAG | Poste de l'étudiant |
 | [Notebook Colab : votre propre assistant](https://colab.research.google.com/github/nevermind78/llm-lab/blob/main/finetune/fine_tuning_colab.ipynb) | Entraîner un modèle LoRA sur vos propres données, le mesurer, l'exporter en GGUF dans Google Drive, pour le Lab 6 | Google Colab, carte graphique gratuite |
 

@@ -90,7 +90,7 @@ curl -s localhost/api/health
 
 1. Dans la console EC2, cochez l'instance `llm-manuel` et copiez la valeur **Public IPv4 DNS**, de la forme `ec2-54-237-228-253.compute-1.amazonaws.com`.
 2. Dans un nouvel onglet, ouvrez `http://ADRESSE-COPIÉE`. Tapez bien `http://` : le site n'a pas de certificat, et `https://` ne répondra pas.
-3. *Attendu : une page « LLM Lab » dont l'en-tête affiche « version dev · llama3.2:3b · modèle prêt ».*
+3. *Attendu : une page « ChatBOT Polytech » dont l'en-tête affiche « version dev · llama3.2:3b · modèle prêt ».*
 4. Saisissez votre code d'accès en haut à droite, posez une question courte, envoyez. *Attendu : après quelques secondes, la réponse s'écrit progressivement ; à la fin, la durée et le débit en caractères par seconde s'affichent dessous.*
 5. Videz le champ du code et renvoyez une question. *Attendu : « Échec : code d'accès invalide ».*
 

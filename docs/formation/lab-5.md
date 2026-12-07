@@ -42,7 +42,7 @@ N'exécutez pas la commande `./run.sh` proposée par GitHub : le service la remp
 ## Tâche 3 — Livrer une modification
 
 1. GitHub > `app/static/index.html` > crayon **Edit this file**.
-2. Remplacez `<h1>LLM Lab</h1>` par `<h1>LLM Lab de PRÉNOM</h1>`, puis **Commit changes**.
+2. Remplacez `<h1>ChatBOT Polytech</h1>` par `<h1>ChatBOT Polytech de PRÉNOM</h1>`, puis **Commit changes**.
 3. Suivez l'onglet **Actions**, puis rechargez la page web. *Attendu, environ une minute après le commit : le nouveau titre et un nouveau numéro de version, sans aucune commande sur l'instance.*
 4. Console ECR > `llm-app`. *Attendu : une image par commit déployé, étiquetée par son identifiant, en plus de `v1`.*
 
@@ -63,8 +63,8 @@ FAILED tests/test_api.py::test_message_trop_long - AssertionError: assert 200 ==
 ## Tâche 5 — Revenir à une version précédente
 
 1. Onglet **Actions** > ouvrez l'exécution verte de la tâche 2 > **Re-run all jobs** > **Re-run jobs**.
-2. Rechargez la page web. *Attendu : l'ancien titre « LLM Lab » et l'ancien numéro de version sont de retour.*
-3. Relancez de la même façon l'exécution la plus récente pour revenir à la dernière version. *Attendu : le titre « LLM Lab de PRÉNOM » revient.*
+2. Rechargez la page web. *Attendu : l'ancien titre « ChatBOT Polytech » et l'ancien numéro de version sont de retour.*
+3. Relancez de la même façon l'exécution la plus récente pour revenir à la dernière version. *Attendu : le titre « ChatBOT Polytech de PRÉNOM » revient.*
 
 ## Point de contrôle
 

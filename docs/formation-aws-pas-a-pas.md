@@ -331,7 +331,7 @@ curl -s localhost/api/health
 
 1. Dans la console EC2, cochez l'instance `llm-manuel` et copiez la valeur **Public IPv4 DNS**, de la forme `ec2-54-237-228-253.compute-1.amazonaws.com`.
 2. Dans un nouvel onglet, ouvrez `http://ADRESSE-COPIÉE`. Tapez bien `http://` : le site n'a pas de certificat, et `https://` ne répondra pas.
-3. *Attendu : une page « LLM Lab » dont l'en-tête affiche « version dev · llama3.2:3b · modèle prêt ».*
+3. *Attendu : une page « ChatBOT Polytech » dont l'en-tête affiche « version dev · llama3.2:3b · modèle prêt ».*
 4. Saisissez votre code d'accès en haut à droite, posez une question courte, envoyez. *Attendu : après quelques secondes, la réponse s'écrit progressivement ; à la fin, la durée et le débit en caractères par seconde s'affichent dessous.*
 5. Videz le champ du code et renvoyez une question. *Attendu : « Échec : code d'accès invalide ».*
 
@@ -612,7 +612,7 @@ N'exécutez pas la commande `./run.sh` proposée par GitHub : le service la remp
 ### Tâche 3 — Livrer une modification
 
 1. GitHub > `app/static/index.html` > crayon **Edit this file**.
-2. Remplacez `<h1>LLM Lab</h1>` par `<h1>LLM Lab de PRÉNOM</h1>`, puis **Commit changes**.
+2. Remplacez `<h1>ChatBOT Polytech</h1>` par `<h1>ChatBOT Polytech de PRÉNOM</h1>`, puis **Commit changes**.
 3. Suivez l'onglet **Actions**, puis rechargez la page web. *Attendu, environ une minute après le commit : le nouveau titre et un nouveau numéro de version, sans aucune commande sur l'instance.*
 4. Console ECR > `llm-app`. *Attendu : une image par commit déployé, étiquetée par son identifiant, en plus de `v1`.*
 
@@ -633,8 +633,8 @@ FAILED tests/test_api.py::test_message_trop_long - AssertionError: assert 200 ==
 ### Tâche 5 — Revenir à une version précédente
 
 1. Onglet **Actions** > ouvrez l'exécution verte de la tâche 2 > **Re-run all jobs** > **Re-run jobs**.
-2. Rechargez la page web. *Attendu : l'ancien titre « LLM Lab » et l'ancien numéro de version sont de retour.*
-3. Relancez de la même façon l'exécution la plus récente pour revenir à la dernière version. *Attendu : le titre « LLM Lab de PRÉNOM » revient.*
+2. Rechargez la page web. *Attendu : l'ancien titre « ChatBOT Polytech » et l'ancien numéro de version sont de retour.*
+3. Relancez de la même façon l'exécution la plus récente pour revenir à la dernière version. *Attendu : le titre « ChatBOT Polytech de PRÉNOM » revient.*
 
 ### Point de contrôle
 

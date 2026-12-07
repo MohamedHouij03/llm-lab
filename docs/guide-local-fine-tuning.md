@@ -145,7 +145,7 @@ curl.exe -s http://localhost/api/health
 
 ### A4 — Tester dans le navigateur
 
-1. Ouvrez `http://localhost`. *Attendu : la page « LLM Lab », avec l'en-tête « version dev · llama3.2:3b · modèle prêt ».*
+1. Ouvrez `http://localhost`. *Attendu : la page « ChatBOT Polytech », avec l'en-tête « version dev · llama3.2:3b · modèle prêt ».*
 2. Saisissez le code `test-123` en haut à droite, posez une question, envoyez. *Attendu : la réponse s'écrit progressivement, puis la durée et le débit s'affichent.*
 3. Videz le champ du code et renvoyez une question. *Attendu : « Échec : code d'accès invalide ».*
 4. Posez cette question et notez la réponse, vous la comparerez en partie B : « Quelle est l'adresse de l'École Polytechnique de Sousse ? » *Attendu : une adresse inventée. Pendant le test, le modèle a répondu « Rue de la République, 8018 Sousse », qui est fausse.*
