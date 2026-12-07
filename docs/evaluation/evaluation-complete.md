@@ -380,7 +380,7 @@ ls finetune
 
 *Attendu : `ls` liste notamment `creer_modele.sh`, `env-eps.exemple`, `evaluer.py` et `test.jsonl`. Si vous lisez `No such file or directory`, votre dépôt est antérieur à l'ajout du fine-tuning : voyez « Si ça bloque ».*
 
-2. Téléchargez le fichier depuis Google Drive. La variable `ID` est l'identifiant du fichier : la partie du lien de partage située entre `/d/` et `/view`.
+2. Téléchargez le modèle affiné **de l'enseignant** depuis Google Drive. Cette tâche est la même pour tous : vous n'avez pas besoin d'avoir fait le notebook Colab, ni d'avoir un compte Google. La variable `ID` est l'identifiant du fichier sur Drive, la partie de son lien de partage située entre `/d/` et `/view`. Gardez celui indiqué ci-dessous : il désigne le modèle de l'enseignant.
 
 ```bash
 ID=1kQEEPJPb_2AB_degK7UmEkbb0wXiBhPh
