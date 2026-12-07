@@ -905,7 +905,14 @@ docker compose exec ollama ollama stop eps-assistant
 
 *Attendu : `Container llm-app-1 Started`, et aucun message d'erreur.*
 
-La dernière commande décharge `eps-assistant` de la mémoire, sans le supprimer. Sans elle, il y resterait 5 minutes, à côté de `llama3.2:3b` et de `bge-m3` : pendant le test, la mémoire utilisée est alors montée à 7,1 Go sur 7,8.
+La dernière commande décharge `eps-assistant` de la mémoire, **sans le supprimer** : il reste installé, et Ollama le rechargera tout seul à la tâche 6, quand vous le remettrez dans `.env`. Sans elle, il resterait 5 minutes en mémoire, à côté de `llama3.2:3b` et de `bge-m3` : pendant le test, la mémoire utilisée est alors montée à 7,1 Go sur 7,8. Pour le vérifier :
+
+```bash
+docker compose exec ollama ollama list   # modèles installés : eps-assistant y est toujours
+docker compose exec ollama ollama ps     # modèles en mémoire : eps-assistant n'y est plus
+```
+
+Ne confondez pas avec `ollama rm`, qui supprime un modèle.
 
 2. Attendez que l'application ait calculé les embeddings des 53 passages (52 secondes pendant le test), puis vérifiez son état.
 
