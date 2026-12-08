@@ -6,6 +6,8 @@
 
 Si vous n'avez jamais rien fait dans votre Learner Lab, faites quand même cette étape : les commandes ne signalent aucune erreur quand il n'y a rien à effacer.
 
+> **Vous faites l'évaluation sur un nouveau compte Learner Lab ?** C'est prévu : faites toute l'étape 1. Côté AWS, les commandes ne trouveront rien à effacer. Côté GitHub, repartez bien d'un dépôt neuf (1.3) : un ancien dépôt contient des chemins S3 avec le numéro de votre ancien compte, et son exécuteur pointe vers une instance qui n'existe pas dans le nouveau. Si vous changez de compte en cours d'évaluation, voyez la page « État final, aide et nettoyage ».
+
 ## 1.1 — Ouvrir la console AWS
 
 1. Connectez-vous à AWS Academy et ouvrez le cours **AWS Academy Learner Lab**.

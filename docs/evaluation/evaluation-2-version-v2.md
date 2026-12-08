@@ -18,7 +18,7 @@ Il vous faut un deuxième modèle, différent de v1, pour la suite. Deux voies :
 3. Suivez les étapes 0 à 6, avec :
    - `SOURCE = "perso"` et un `NOM_MODELE` à vous, par exemple `assistant-robotique` (minuscules, sans espace ni accent) ;
    - **au moins 20 faits** dans `MES_FAITS`, avec leurs 4 formulations et leur question de test, et au moins 3 refus dans `MES_REFUS`.
-4. Faites l'étape 7 (fusion, conversion, compression). L'étape 8 est facultative. Sautez l'étape 9 : votre registre remplace Google Drive.
+4. Faites l'étape 7 (fusion, conversion, compression). L'étape 8 est facultative. Faites aussi l'étape 9 (copie dans votre Google Drive) : c'est votre sauvegarde. Votre registre S3 reste dans le compte Learner Lab où vous l'avez créé, et si vous deviez changer de compte, c'est cette copie qui vous éviterait de réentraîner le modèle.
 5. Faites l'**étape 10** du notebook, « Publier le modèle dans votre registre S3 », avec la version `v2`. Elle vous fait générer une URL d'envoi dans CloudShell, puis affiche le contenu de `deploy/modele.env` pour votre modèle : copiez-le en entier, jusqu'au guillemet `"` final.
 6. **Ne fermez pas Colab tout de suite** : pour le bonus B, téléchargez d'abord le notebook exécuté (**Fichier** > **Télécharger** > **Télécharger le fichier .ipynb**).
 

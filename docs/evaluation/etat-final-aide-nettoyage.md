@@ -21,6 +21,23 @@
 
 Les autres fichiers sont identiques à ceux du dépôt du cours. Sur l'instance, `docker compose exec ollama ollama list` affiche notamment `eps-assistant:v1`, votre v2, `eps-assistant` (étape 4), `bge-m3` (étape 5) et `llama3.2:3b`.
 
+## Changer de compte Learner Lab en cours d'évaluation
+
+Tout ce qui est sur AWS reste dans l'ancien compte : l'instance, ses modèles, le dépôt d'images, le registre S3. On ne peut pas les transférer : le Learner Lab interdit de partager une image d'instance avec un autre compte. En revanche, tout se reconstruit, parce que votre dépôt GitHub et les modèles sur Google Drive ne dépendent d'aucun compte AWS.
+
+Dans le nouveau compte, avec votre dépôt actuel (ne le recréez pas) :
+
+1. **Étape 1** : tâches 1.1, 1.2 et 1.4 seulement. Sautez la tâche 1.3.
+2. **Étape 2** : tâche 0 (ECR), puis tâches 1 et 2 (la pile), avec l'adresse de votre dépôt actuel.
+3. **Étape 3** : sur GitHub, **Settings** > **Actions** > **Runners**, supprimez l'ancien exécuteur (**Remove runner** > **Force remove**), puis refaites la tâche 1 pour en installer un sur la nouvelle instance.
+4. **Étape 5** : tâches 2 et 3 (`bge-m3`, puis `RAG=1` dans `.env`).
+5. **Partie 1** : recréez le registre. Son nom contient le numéro du nouveau compte.
+6. **Partie 2** : republiez v1 depuis Google Drive.
+7. **v2** : pour la voie B, refaites la voie B de la partie 6. Pour la voie A, faites de même avec votre copie sur Google Drive (étape 9 du notebook) : partagez-la (**Tous les utilisateurs disposant du lien**), et utilisez son identifiant et votre `NOM` dans les commandes de la voie B.
+8. **Dans le dépôt**, remplacez l'ancien numéro de compte par le nouveau dans la ligne `MODEL_S3` de `deploy/modele.env`, et de `deploy/v1.env` et `deploy/v2.env` s'ils existent. Faites **Commit changes** : le pipeline télécharge les modèles depuis le nouveau registre et redéploie l'application.
+
+Pour le bonus B, gardez le notebook exécuté du premier entraînement : il fait foi. L'empreinte de votre v2 ne change pas, puisque c'est le même fichier.
+
 ## Si ça bloque
 
 | Symptôme | Remède |
