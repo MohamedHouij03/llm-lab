@@ -1,4 +1,3 @@
-../../.github/workflows/
 name: ci-cd
 on:
   push:
