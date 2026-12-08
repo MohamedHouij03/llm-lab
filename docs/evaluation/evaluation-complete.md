@@ -950,8 +950,8 @@ Parties 6 et 7. Vous publiez un deuxième modèle, vous le déployez par un simp
 
 Il vous faut un deuxième modèle, différent de v1, pour la suite. Deux voies :
 
-- **Voie A, votre propre assistant entraîné dans Colab** : c'est la voie normale, et elle seule donne droit au **bonus B** ;
-- **Voie B, le modèle Colab de l'enseignant** : si Colab vous refuse la carte graphique, ou si votre compte Google pose problème. Elle n'enlève aucun point dans l'évaluation, mais elle ne donne pas le bonus B.
+- **Voie A, votre propre assistant entraîné dans Colab** : elle demande un compte Google et la carte graphique gratuite de Colab, et elle seule donne droit au **bonus B** ;
+- **Voie B, le modèle Colab de l'enseignant** : sans Colab ni compte Google, tout se fait sur votre instance. Elle permet d'obtenir toutes les notes de l'évaluation, y compris le bonus A ; seul le bonus B lui est fermé.
 
 #### Voie A — Votre propre assistant, entraîné dans Colab
 
@@ -1099,7 +1099,7 @@ Répondez dans `RENDU.md`, en quelques lignes chacune.
 
 1. Pourquoi le fichier du modèle n'est-il pas dans le dépôt Git ? Qu'est-ce qui y est à la place ?
 2. À quoi sert l'empreinte SHA-256 ? Que se passerait-il si quelqu'un remplaçait le fichier dans S3 sans changer `deploy/modele.env` ?
-3. Pourquoi générer une URL d'envoi dans CloudShell, plutôt que de coller des identifiants AWS dans Colab ?
+3. Pour envoyer un modèle depuis Colab, l'étape 10 du notebook fait générer une URL d'envoi dans CloudShell, plutôt que de coller des identifiants AWS dans Colab. Pourquoi ? Si vous avez suivi la voie B, lisez cette étape dans le notebook, sans l'exécuter.
 4. Le chemin S3 contient déjà la version (`v1`, `v2`). À quoi sert alors le versionnage du bucket ?
 5. Pourquoi le retour à v1 a-t-il été si rapide ? Que faudrait-il prévoir si l'on déployait 20 versions successives ?
 

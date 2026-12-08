@@ -8,8 +8,8 @@ Parties 6 et 7. Vous publiez un deuxième modèle, vous le déployez par un simp
 
 Il vous faut un deuxième modèle, différent de v1, pour la suite. Deux voies :
 
-- **Voie A, votre propre assistant entraîné dans Colab** : c'est la voie normale, et elle seule donne droit au **bonus B** ;
-- **Voie B, le modèle Colab de l'enseignant** : si Colab vous refuse la carte graphique, ou si votre compte Google pose problème. Elle n'enlève aucun point dans l'évaluation, mais elle ne donne pas le bonus B.
+- **Voie A, votre propre assistant entraîné dans Colab** : elle demande un compte Google et la carte graphique gratuite de Colab, et elle seule donne droit au **bonus B** ;
+- **Voie B, le modèle Colab de l'enseignant** : sans Colab ni compte Google, tout se fait sur votre instance. Elle permet d'obtenir toutes les notes de l'évaluation, y compris le bonus A ; seul le bonus B lui est fermé.
 
 ### Voie A — Votre propre assistant, entraîné dans Colab
 
