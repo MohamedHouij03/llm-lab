@@ -54,7 +54,7 @@ rm -rf ~/llm-lab && echo "fait"
 
 ## 1.3 — Repartir d'un dépôt GitHub neuf
 
-1. Si vous avez déjà un dépôt `llm-lab` sur votre compte GitHub, supprimez-le : dépôt > **Settings** > tout en bas, **Delete this repository**, puis confirmez. Son exécuteur GitHub disparaît avec lui.
+1. Si vous avez déjà un dépôt `llm-lab` sur votre compte GitHub, renommez-le pour garder votre travail des labs : dépôt > **Settings** > **Repository name**, saisissez `llm-lab-ancien`, puis **Rename**. Son exécuteur et ses chemins S3 désignent votre ancien compte AWS : ce dépôt ne servira plus que de souvenir. Vous pouvez aussi le supprimer (**Settings** > tout en bas, **Delete this repository**).
 2. Ouvrez le dépôt du cours, indiqué par l'enseignant, puis cliquez **Use this template** > **Create a new repository**.
 3. Dans **Repository name**, saisissez `llm-lab`. Choisissez **Public**. Cliquez **Create repository**. *Attendu : votre dépôt `GITHUB/llm-lab` contient notamment les dossiers `app`, `finetune`, `infra`, `pipeline` et `tests`, et le fichier `app/connaissances.md`.*
 

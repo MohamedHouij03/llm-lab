@@ -114,7 +114,7 @@ rm -rf ~/llm-lab && echo "fait"
 
 ### 1.3 — Repartir d'un dépôt GitHub neuf
 
-1. Si vous avez déjà un dépôt `llm-lab` sur votre compte GitHub, supprimez-le : dépôt > **Settings** > tout en bas, **Delete this repository**, puis confirmez. Son exécuteur GitHub disparaît avec lui.
+1. Si vous avez déjà un dépôt `llm-lab` sur votre compte GitHub, renommez-le pour garder votre travail des labs : dépôt > **Settings** > **Repository name**, saisissez `llm-lab-ancien`, puis **Rename**. Son exécuteur et ses chemins S3 désignent votre ancien compte AWS : ce dépôt ne servira plus que de souvenir. Vous pouvez aussi le supprimer (**Settings** > tout en bas, **Delete this repository**).
 2. Ouvrez le dépôt du cours, indiqué par l'enseignant, puis cliquez **Use this template** > **Create a new repository**.
 3. Dans **Repository name**, saisissez `llm-lab`. Choisissez **Public**. Cliquez **Create repository**. *Attendu : votre dépôt `GITHUB/llm-lab` contient notamment les dossiers `app`, `finetune`, `infra`, `pipeline` et `tests`, et le fichier `app/connaissances.md`.*
 
@@ -1269,7 +1269,7 @@ Pour le bonus B, gardez le notebook exécuté du premier entraînement : il fait
 | Symptôme | Remède |
 | --- | --- |
 | Étape 1.2 : `DELETE_FAILED`, ou la commande ne rend pas la main après 10 minutes | Console **CloudFormation** > pile `llm-lab` > **Delete**, puis relancez le bloc |
-| Étape 1.3 : le nom `llm-lab` est déjà pris sur votre compte GitHub | Supprimez l'ancien dépôt, ou choisissez un autre nom et utilisez-le partout à la place de `llm-lab` |
+| Étape 1.3 : le nom `llm-lab` est déjà pris sur votre compte GitHub | Renommez l'ancien dépôt (**Settings** > **Repository name**, par exemple `llm-lab-ancien`), ou choisissez un autre nom et utilisez-le partout à la place de `llm-lab` |
 | Voie B : le fichier téléchargé fait quelques Ko | Le lien Drive de l'enseignant n'est pas encore partagé, ou Google limite les téléchargements : prévenez l'enseignant |
 | `create-bucket` : `AccessDenied` | Le Learner Lab refuse la création : prévenez l'enseignant |
 | `create-bucket` : `BucketAlreadyExists` | Le nom est pris : ajoutez un suffixe, par exemple `llm-lab-modeles-COMPTE-2`, et gardez-le partout |

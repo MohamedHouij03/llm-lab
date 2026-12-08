@@ -43,7 +43,7 @@ Pour le bonus B, gardez le notebook exécuté du premier entraînement : il fait
 | Symptôme | Remède |
 | --- | --- |
 | Étape 1.2 : `DELETE_FAILED`, ou la commande ne rend pas la main après 10 minutes | Console **CloudFormation** > pile `llm-lab` > **Delete**, puis relancez le bloc |
-| Étape 1.3 : le nom `llm-lab` est déjà pris sur votre compte GitHub | Supprimez l'ancien dépôt, ou choisissez un autre nom et utilisez-le partout à la place de `llm-lab` |
+| Étape 1.3 : le nom `llm-lab` est déjà pris sur votre compte GitHub | Renommez l'ancien dépôt (**Settings** > **Repository name**, par exemple `llm-lab-ancien`), ou choisissez un autre nom et utilisez-le partout à la place de `llm-lab` |
 | Voie B : le fichier téléchargé fait quelques Ko | Le lien Drive de l'enseignant n'est pas encore partagé, ou Google limite les téléchargements : prévenez l'enseignant |
 | `create-bucket` : `AccessDenied` | Le Learner Lab refuse la création : prévenez l'enseignant |
 | `create-bucket` : `BucketAlreadyExists` | Le nom est pris : ajoutez un suffixe, par exemple `llm-lab-modeles-COMPTE-2`, et gardez-le partout |
